@@ -1,0 +1,21 @@
+meta {
+  name: Create Animal
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/animals
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nombre": "Max",
+    "especie": "Canis lupus familiaris",
+    "raza": "Golden Retriever",
+    "edad": 3,
+    "peso": 28.5
+  }
+}

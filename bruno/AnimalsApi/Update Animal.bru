@@ -1,0 +1,18 @@
+meta {
+  name: Update Animal
+  type: http
+  seq: 4
+}
+
+patch {
+  url: http://localhost:3000/animals/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "edad": 4,
+    "peso": 30.2
+  }
+}
